@@ -8,7 +8,7 @@ function Hero2(props){
     
             <div className="flex flex-col py-0">
                 <div className="relative group">
-                <img src={'/src/assets/' + props.WatchImage} alt="HeroImage" className="w-[300px] h-[300px] object-cover pt-20 transition-transform duration-300 hover:scale-110 cursor-pointer" />
+                <img src={'/public/images/' + props.WatchImage} alt="HeroImage" className="w-[300px] h-[300px] object-cover pt-20 transition-transform duration-300 hover:scale-110 cursor-pointer" />
                 
                 <div className="absolute bottom-0 left-0 w-full bg-[#000000] text-xl text-white bg-opacity-50 flex items-center justify-center gap-4 opacity-0 transition-opacity duration-300 group-hover:opacity-100">
                     <button className="bg-gray-800 cursor-pointer text-white p-2 rounded-full hover:bg-[#333333]"> <IoMdAdd /></button>
