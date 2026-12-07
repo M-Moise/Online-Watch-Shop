@@ -1,6 +1,6 @@
 function InnerContent(){
     return(
-        <div className="flex flex-row items-center justify-center gap-6  py-40">
+        <div className="flex flex-row items-center justify-center gap-6  py-25">
             <div>
             <img src="/public/images/watch8.png" alt="WatchImage" className="w-[400px] h-[400px] object-cover rounded-[20px] pr-10 transition-transform duration-300 hover:scale-110" />
             </div>

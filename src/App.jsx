@@ -30,7 +30,7 @@ function App() {
 
 
 
-        <div className=" bg-[url('/public/images/hero-background-image.jpg')] bg-cover bg-center bg-no-repeat h-[900px]">
+        <div className=" bg-[url('/public/images/hero-background-image.jpg')] bg-cover bg-center bg-no-repeat h-[800px]">
 
         <div className=" p-2 ml-[5%] mr-[5%]">
         <TopNav  brandName="Add everything or remove it.."
