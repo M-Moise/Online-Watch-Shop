@@ -66,22 +66,20 @@ function App() {
 
      <div className="bg-[#000000] flex flex-rows gap-20 items-center justify-center py-10">
 
-      <div className="bg-[url('/public/images/backgroundforwatch1.jpg')]">
-      <Card Watch="watch7.png" 
+      
+      <Card Watch="backgroundimage04.jpg" 
             Title1="BIG SALE"
             Content="30%"
             Title2="Up to"
             
         />
-        </div>
-
-       <div className="bg-[url('/public/images/backgroundforwatch2.jpg')]">
+       
         <Card Title1="BLACK"
             Content="Shop Now"
-            Watch="watch6.png" 
+            Watch="backgroundimage05.jpg" 
             Title2=" EDITIONS"
         />
-        </div>
+      
      </div>
 
       <div className="bg-[#000000] flex flex-rows">

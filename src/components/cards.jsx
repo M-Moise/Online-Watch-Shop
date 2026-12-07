@@ -1,16 +1,18 @@
 function Card(props){
     return(
     
-            <div className="flex flex-rows py-0">
-                <div>
-                <img src={'/public/images/' + props.Watch} alt="HeroImage" className="w-[300px] h-[300px] object-cover transition-transform duration-300 hover:scale-110 cursor-pointer" />
-                </div>
-                <div className="flex flex-col items-center justify-center gap-2 pr-10">
-                    <h3 className="text-2xl font-Inter text-[#F5F5F5] text-[22px] pb-5">{props.Title1} <br /> {props.Title2}</h3>
-                    <h2 className="text-4xl font-light text-[#fbba72] text-[20px]">{props.Content}</h2>
-                    
-                </div>
+           <div className="h-80 w-150 bg-cover bg-center bg-no-repeat items-end justify-center px-4 flex flex-col transition-transform duration-300 hover:scale-105 cursor-pointer" style={{ backgroundImage: `linear-gradient(rgba(0, 0, 0, 0.1), rgba(0, 0, 0, 0.5)),  url(/public/images/${props.Watch})` }}>
+
+           
+            {/* <div className="flex flex-col text-end gap-2"> */}
+            <h1 className="text-white text-2xl font-inter py-6 px-6">{props.Title1} <br /> {props.Title2}</h1>
+            <p className="  text-xl text-[#ffd29d] font-inter py-6 px-6">
+              {props.Content}
+            </p>
+            {/* </div> */}
+
             </div>
+           
         
     );
 
