@@ -1,5 +1,6 @@
 import Nav2 from "./nav2";
 
+
 function Nav(props){
     return(
         <div>

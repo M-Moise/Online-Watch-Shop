@@ -6,7 +6,7 @@ import { FaInstagram } from "react-icons/fa";
 function Footer(){
     return(
         <div className="bg-[#000000] py-10 flex flex-col gap-10 items-center justify-center">
-            <h1 className="text-gray-300 text-4xl font-bold">ELLESI</h1>
+            <h1 className="text-gray-300 text-4xl font-bold">MOISE'S SHOP</h1>
             <p className="text-gray-500 text-[14px]">Lorem Ipsum has been the industry's standard dummy text ever since the 1500s. Lorem ipsum dolor sit amet, consectetur Nulla <br />fringilla purus Lorem ipsum dosectetur adipisicing elit at leo dignissim congue. Mauris elementum accumsan leo vel tempor.</p>
 
 

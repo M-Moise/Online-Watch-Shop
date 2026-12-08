@@ -30,7 +30,7 @@ function App() {
 
 
 
-        <div className=" bg-[url('/images/hero-background-image.jpg')] bg-cover bg-center bg-no-repeat h-[800px]">
+        <div className=" bg-[url('/images/hero-background-image.jpg')] bg-cover bg-center bg-no-repeat h-[700px]">
 
         <div className=" p-2 ml-[5%] mr-[5%]">
         <TopNav  brandName="Add everything or remove it.."
@@ -41,7 +41,7 @@ function App() {
         />
         
         
-         <Nav brandName="elessi"  
+         <Nav brandName="MOISE'S SHOP"  
       rightnav={<CgMenuGridR  className="size-8 text-gray-500"/>} rightnav2= {<RiShoppingBag2Line className="size-8 text-gray-500"/>}
       rightnav3={<MdFavoriteBorder className="size-8 text-gray-500"/>}
       rightnav4={<BiSearchAlt className="size-8 text-gray-500"/>}/>
