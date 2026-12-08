@@ -1,7 +1,7 @@
 function Card(props){
     return(
     
-           <div className="h-80 w-150 bg-cover bg-center bg-no-repeat items-end justify-center px-4 flex flex-col transition-transform duration-300 hover:scale-105 cursor-pointer" style={{ backgroundImage: `linear-gradient(rgba(0, 0, 0, 0.1), rgba(0, 0, 0, 0.5)),  url(/public/images/${props.Watch})` }}>
+           <div className="h-80 w-150 bg-cover bg-center bg-no-repeat items-end justify-center px-4 flex flex-col transition-transform duration-300 hover:scale-105 cursor-pointer" style={{ backgroundImage: `linear-gradient(rgba(0, 0, 0, 0.1), rgba(0, 0, 0, 0.5)),  url(/images/${props.Watch})` }}>
 
            
             {/* <div className="flex flex-col text-end gap-2"> */}

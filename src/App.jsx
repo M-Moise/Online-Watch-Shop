@@ -30,7 +30,7 @@ function App() {
 
 
 
-        <div className=" bg-[url('/public/images/hero-background-image.jpg')] bg-cover bg-center bg-no-repeat h-[800px]">
+        <div className=" bg-[url('/images/hero-background-image.jpg')] bg-cover bg-center bg-no-repeat h-[800px]">
 
         <div className=" p-2 ml-[5%] mr-[5%]">
         <TopNav  brandName="Add everything or remove it.."
@@ -53,7 +53,7 @@ function App() {
      </div>
       <div className="bg-[#000000] flex flex-row gap-10 ">
         
-        <img src='/public/images/person10.jpg' alt="HeroImage" className="w-1/2 h-[1200px] object-cover gb-gray-400" />
+        <img src='/images/person10.jpg' alt="HeroImage" className="w-1/2 h-[1200px] object-cover gb-gray-400" />
       
         <div className="flex grid grid-cols-2 gap-4 p-10">
        <Hero2 WatchImage="watch1.png" Type="Men's Watch" WatchName="Classic Black" Price={199.99} /> 
@@ -91,7 +91,7 @@ function App() {
        <Hero2 WatchImage="watch4.png" Type="Men's Watch" WatchName="Classic Black" Price={199.99} />
          </div>
 
-       <img src='/public/images/person.jpg' alt="HeroImage" className="w-1/2 h-[1200px] object-cover p-0 m-0 bg-black-200" />
+       <img src='/images/person.jpg' alt="HeroImage" className="w-1/2 h-[1200px] object-cover p-0 m-0 bg-black-200" />
        
      </div>
 
